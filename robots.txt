@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://panagranit.github.io/cliff-howell-music/sitemap.xml
