@@ -20,27 +20,33 @@
 
   <header class="site-header" id="top">
     <nav class="nav container" aria-label="Primary">
-      <a class="brand" href="#top">Cliff <span>Howell</span></a>
+      <a class="brand" href="#top">Cliff Howell</a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-menu" id="nav-menu">
+        <li><a href="#top">Home</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#listen">Listen &amp; Watch</a></li>
+        <li><a href="#listen">Watch</a></li>
         <li><a href="#jam">Wednesday Jam</a></li>
         <li><a href="#venues">Venues</a></li>
-        <li><a href="#booking" class="nav-cta">Book Cliff</a></li>
+        <li><a href="#booking" class="nav-cta">Booking</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
+    <!-- LANDING BANNER -->
+    <section class="banner" aria-labelledby="banner-title">
+      <picture class="banner-art" aria-hidden="true">
+        <source srcset="images/jazz-banner-art.webp" type="image/webp" />
+        <img src="images/jazz-banner-art.jpg" alt="" width="1280" height="720" fetchpriority="high" />
+      </picture>
+      <div class="banner-overlay" aria-hidden="true"></div>
+      <div class="container banner-grid">
+        <div class="banner-copy">
           <p class="eyebrow">West Orange &amp; Greater Newark, NJ</p>
-          <h1>Cliff Howell</h1>
+          <h1 id="banner-title"><span>Cliff</span> <span>Howell</span></h1>
           <p class="hero-roles">Jazz Guitarist <span aria-hidden="true">·</span> Performer <span aria-hidden="true">·</span> Educator</p>
           <p class="hero-tagline">&ldquo;More than five decades of jazz&hellip;<br />One voice, One guitar, One community.&rdquo;</p>
           <div class="hero-actions">
@@ -48,9 +54,42 @@
             <a class="btn btn-outline" href="#listen">Watch Live</a>
           </div>
         </div>
-        <figure class="hero-photo">
+        <figure class="banner-photo">
           <img src="images/cliff-howell-hero-archtop-cropped.jpg" alt="Cliff Howell seated, playing his golden hollow-body archtop guitar" width="1500" height="1490" fetchpriority="high" />
         </figure>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="highlights" aria-label="Highlights">
+      <div class="container highlight-grid">
+        <a class="highlight-card" href="#jam">
+          <div class="highlight-thumb"><img src="images/oakley-jazz-session-flyer.jpg" alt="" width="900" height="1114" loading="lazy" /></div>
+          <div class="highlight-body">
+            <p class="highlight-kicker">Weekly Jam</p>
+            <h2>Wednesdays, 7&ndash;10 PM</h2>
+            <p>Rizzolution Jazz Session at The Oakley Kitchen, Nutley</p>
+            <span class="highlight-link">Jam details <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+        <a class="highlight-card" href="#listen">
+          <div class="highlight-thumb"><img src="images/cliff-howell-guitar-duo.jpg" alt="" width="1500" height="1124" loading="lazy" /></div>
+          <div class="highlight-body">
+            <p class="highlight-kicker">Featured Live Clip</p>
+            <h2>Escape Bar, Trenton</h2>
+            <p>Live performance, April 2026, plus more videos from Newark and beyond</p>
+            <span class="highlight-link">Watch <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
+        <a class="highlight-card" href="https://medium.com/@panagranit/how-i-learned-to-play-the-guitar-554e58fc5dfe" target="_blank" rel="noopener">
+          <div class="highlight-thumb"><img src="images/cliff-howell-sunburst.jpg" alt="" width="1072" height="2176" loading="lazy" /></div>
+          <div class="highlight-body">
+            <p class="highlight-kicker">Read Cliff&rsquo;s Story</p>
+            <h2>&ldquo;How I Learned to Play the Guitar&rdquo;</h2>
+            <p>Cliff&rsquo;s essay on Medium</p>
+            <span class="highlight-link">Read the essay <span aria-hidden="true">&rarr;</span></span>
+          </div>
+        </a>
       </div>
     </section>
 
